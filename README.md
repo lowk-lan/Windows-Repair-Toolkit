@@ -14,15 +14,16 @@ This is not a debloating or aggressive optimization tool. It does not intentiona
 
 ## What's Inside
 
-- **Network Repair** — Utilities for resetting Winsock, restoring TCP/IP configuration, renewing IP addresses, and clearing the DNS resolver cache.
-- **Windows Repair** — DISM and System File Checker (SFC) utilities for diagnosing and repairing Windows component store and system file corruption.
-- **File Cleanup** — Removes temporary files from Windows and the current user's temporary directories.
-- **Event Log Management** — Optional utility for clearing accessible Windows Event Logs when necessary.
-- **Menu-Driven Interface** — A simple command-line interface with organized sections, administrator elevation, and confirmation prompts.
+- **Network Repair:** Utilities for resetting Winsock, restoring TCP/IP configuration, renewing IP addresses, and clearing the DNS resolver cache.
+- **Windows Repair:** DISM and System File Checker (SFC) utilities for diagnosing and repairing Windows component store and system file corruption.
+- **File Cleanup:** Removes temporary files from Windows and the current user's temporary directories.
+- **Event Log Management:** Optional utility for clearing accessible Windows Event Logs when necessary.
+- **Menu-Driven Interface:** A simple command-line interface with organized sections, administrator elevation, and confirmation prompts.
 
 ## Features
 
 ### Network Repair
+
 - Reset Winsock Catalog
 - Reset TCP/IP Stack
 - Release Current IP Address
@@ -31,6 +32,7 @@ This is not a debloating or aggressive optimization tool. It does not intentiona
 - Run All Network Repair Commands
 
 ### Windows Repair
+
 - DISM Component Store Health Check
 - DISM Component Store Scan
 - DISM Restore Health
@@ -38,6 +40,7 @@ This is not a debloating or aggressive optimization tool. It does not intentiona
 - Recommended DISM + SFC Repair Sequence
 
 ### File Cleanup & Maintenance
+
 - Clean User Temporary Files
 - Clean Windows Temporary Files
 - Clean Both Temporary Directories
